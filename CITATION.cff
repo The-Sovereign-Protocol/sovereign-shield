@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or architecture specification, please cite the Sovereign Shield preprint."
+title: "Sovereign Shield: Compliant Zero-Knowledge Privacy Pools and Shielded Cross-Program Execution on the Solana Virtual Machine"
+type: software
+authors:
+  - family-names: "Suhaimi"
+    given-names: "F."
+    orcid: "https://orcid.org/0009-0007-9023-5370"
+version: "preprint"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24772270"
+url: "https://doi.org/10.5281/zenodo.24772270"
+repository-code: "https://github.com/The-Sovereign-Protocol/sovereign-shield"
+license: "MIT"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Suhaimi"
+      given-names: "F."
+      orcid: "https://orcid.org/0009-0007-9023-5370"
+  title: "Sovereign Shield: Compliant Zero-Knowledge Privacy Pools and Shielded Cross-Program Execution on the Solana Virtual Machine"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.24772270"
+  url: "https://doi.org/10.5281/zenodo.24772270"

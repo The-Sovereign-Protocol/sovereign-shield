@@ -1,0 +1,16 @@
+{
+  "name": "@sovereign-protocol/sovereign-shield",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "description": "Compliant ZK Privacy Pools and Shielded CPI Execution on Solana (Phase 02 Scaffold)",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p sdk/tsconfig.json",
+    "circuits:check": "echo 'Install circom 2.x + circomlib to compile circuits/v1/*.circom and circuits/v2/*.circom'",
+    "anchor:build": "anchor build",
+    "anchor:test": "anchor test"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,20 @@
+[package]
+name = "asp-registry"
+version = "0.1.0"
+description = "Permissionless Multi-ASP Root Registry & Slashing Program (Phase 02 Scaffold)"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "asp_registry"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = "0.30.1"
