@@ -16,4 +16,4 @@ jobs:
           node-version: "22"
       - run: npm install typescript@5.7.2 --no-save
       - run: npx tsc -p sdk/tsconfig.json
-            - run: node --test sdk/src/extHash.test.mjs
+      - run: node --test sdk/src/extHash.test.mjs
