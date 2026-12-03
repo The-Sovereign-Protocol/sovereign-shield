@@ -17,7 +17,7 @@ export function truncate248BigEndian(digest32: Uint8Array): bigint {
 }
 
 /**
- * Serializes ShieldExtParams into the canonical 160-byte preimage
+ * Serializes ShieldExtParams into the canonical 168-byte preimage
  * hashed with Keccak-256 on-chain and truncated to 248 bits.
  */
 export function encodeExtHashPreimage(params: ShieldExtParams): Uint8Array {
